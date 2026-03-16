@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 8 Contact Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Week 8 Contact Form</h1>
+    <p>Use this form to send course-related questions and messages.</p>
+  </header>
+
+  <main>
+    <section class="form-wrapper" aria-labelledby="form-title">
+      <h2 id="form-title">Send a Message</h2>
+
+      <form action="https://formspree.io/f/xzdjanrg" method="POST">
+        <input type="hidden" name="_subject" value="Week 8 Form Submission">
+
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        </div>
+
+        <div class="form-group">
+          <label for="course-section">Course Section</label>
+          <select id="course-section" name="courseSection" required>
+            <option value="">Select your course section</option>
+            <option value="section-01">Section 01</option>
+            <option value="section-02">Section 02</option>
+            <option value="section-03">Section 03</option>
+            <option value="section-04">Section 04</option>
+          </select>
+        </div>
+
+        <fieldset class="form-group radio-group">
+          <legend>Reason for Contact</legend>
+
+          <label>
+            <input type="radio" name="reason" value="assignment-question" required>
+            Assignment Question
+          </label>
+
+          <label>
+            <input type="radio" name="reason" value="technical-help">
+            Technical Help
+          </label>
+
+          <label>
+            <input type="radio" name="reason" value="course-information">
+            Course Information
+          </label>
+
+          <label>
+            <input type="radio" name="reason" value="other">
+            Other
+          </label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Type your message here" required></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
